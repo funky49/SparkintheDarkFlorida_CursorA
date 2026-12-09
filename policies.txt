@@ -1,3 +1,398 @@
-test
-test
-test
+10       |20       |30       |40       |50       |60       |70       |80       |90       |100      |110      |120      |130------X
+.........|.........|.........|.........|.........|.........|.........|.........|.........|.........|.........|X........|.........|
+
+
+,p$$$$$$$$$$$$$MMMMMMMBBBbo...,,,od8bo,,...........,od8bo,,,,,.......,,od8bo,,odBBBBMMMMMMM$$$$$$$$$$$$$$$$p,
+$$$$$$$VP"` `"P$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$P"`  `"PV$$$$$$$$
+$$$$YT'`      `d$$$P#""```````'''''^^^^^^YWWWWWWWW"`     '"MWWWWWWWW$b,  "^^```````""#P$$$d'         `'TY$$$$
+$$WBd                 ,,,vvvmMMPRYPi      `Y$$$$P'  vnn,    'Y$$$$$$$$P   iPYRPMmvvv,,,                 bBW$$
+$$$$$           __vvmMMMMMMM$GGGGM$$i        "!"   $P'`P'     "!$$$$$$P  i$$MGGGG$MMMMMMMmvv__          $$$$$
+$$Q^'      _,n$$$$$$$$$$$$$$$"   "J$Bl           ,$$s..  UNKY  $$$$$$P  lB$J"   "$$$$$$$$$$$$$$n,_      '^Y$$
+$i'   .,nm$$$$$$$R^` _ `$$$$$$$:  |$$b:           T$$PT"       $$$$$P  :b$$|  :$$$$$$$` _`^R$$$$$$$mn,.   'i$
+$:    m$$$$YT^$$$$B_ ``_v$$$$$$$b::$$$:            $$  vo  ov  `"""'   :$$$::b$$$$$$$v_`` _B$$$$"^TY$$$$m  :$
+$K    B$$P   d$$$$$$$nn$$$MMMM$$$$b:$$l            $$  $$  $$ .sYYs,   l$$:b$$$$MMMM$$$nn$$$$$$$$L,  P$$B  $$
+$$   'W$:  f$$$MMM$$$$$$$$MMM$$$$$$:$$o                `$PP$$ $$, l$   o$$:$$$$$$MMM$$$$$$$$$MMM$$$Z  7$W' $$
+$$   Y$$  l$$$MMM$$$$$$$$$$$$$$MMM$$$$R                    $$ `YBJ$$   R$$$$MMM$$$$$$$$$$$$$$MMM$$$l  l$Y  $$
+$$   '$$i l$$$$$$PT"`       `"YM$$M$$$$:                   T$     $$  :$$$$M$$MY"`       `"TP$$$$$$l i$$'  $$
+$$    $W$ $$$$$P                `$$MM$$Y                   !:     l$  Y$$MM$$`                P$$$$$ $W$   $$
+$$   'M$$$$$$M      _:;;;:.      J$$$$M,                   :          ,M$$$$J      .:;;;:_      M$$$$$$M'  $$
+$$    $$$MM$$l.    'lMMMMMD:     Y$$$$$K                   ;          K$$$$$Y     :DMMMMMl'    .l$$MM$$$   $$
+$$    Y$$$$$$$l     "MMMMMMD     l$$$$$n                   o          n$$$$$l     DMMMMMM"     l$$$$$$$Y   $$
+$:   'M$MMM$$l,      ^YYY^      d$$$ 7$,                             ,$Y $$$d      ^YYY^      ,l$$MMM$M'   :$
+$Q.   I$$$$$$$$y             _,q$$$  $$K                              K$$  $$$q,_             y$$$$$$$I:  .P$
+$$$  '$$$~$$$$44y,_    _.,p$$$$$$: Y$$D                               D$$Y :$$$$$$p,._    _,y44$$$$~$$$:  $$$
+$$:   J$$K  '$$$MMM$$$$$$MMMMM$$@  TD$$b                              b$$DT  @$$MMMMM$$$$$$MMM$$$'  7$J:  :$$
+$$:   :$W$i,  @$$MM$$$$&7$P$$$$$$$b_`"$M                   O          M$"`_b$$$$$$$P$7&$$$$MM$$@  ,i$W$:  :$$
+$$:    $$$$K  f$$$$PT"`       `"YM$M$ i$,                            ,$i $M$MY"`       `"TP$$$$f  K$$$$:  :$$
+$$:   :$W$$ Y$$P                `$$$$$$l                   :          l$$$$$$`                P$$Y $$W$:  :$$
+$$:   :$$$  $$M      _:;;;:.      J$$$$l,                  6         ,l$$$$J      .:;;;:_      M$$  $$$:  :$$
+$$:   :$$$$$$l.    'lMMMMMD:     Y$$$$$K                              K$$$$$Y     :DMMMMMl'    .l$$$$$$:  :$$
+$$:   :%W$$$$l      "MMMMMMD     l$MM$$K.                            .K$$MM$l     DMMMMMM"      l$$$$W%:  :$$
+$$$   `PWW$M$$l,      ^YYY^      d$$M$$$:                `"o"'       :$$$M$$d      ^YYY^      ,l$$M$WWP`  $$$
+$$P   :$$W$$$$$y             _,q$MM$$$$l,             .:oq i po:.    ,l$$$$MM$q,_             y$$$$$W$$:  7$$
+$$:.  :$$$Q$QQ$$44y,_    _.,p$$$$$MMM$$Kb            "   Y\M/P   "   bK$$MMM$$$$$p,._    _,y44$$QQ$Q$$$: .:$$
+$$$$$$$:: $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$WWM^^^^^^^^"...qo""^""op.."WW$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$:::$$$$$$
+||   ||:::[[                                                                                      ]]   |t4md|
+$$$$$$Y:: Y$$$$$$$$$$$$$$$$$$$$$$$$$$$$$MMWvvvvvvvv,......,vvvvvvvWMM$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$:::$$$$$$
+$$$$$M'                                                                                                 bBW$$
+$$$$$'                                                                                                  $$$$$
+$$Q^'               SPARK IN THE DARK FLORIDA LLC -- COMBINED POLICIES                                  '^Y$$
+$i'                 This single file combines the Privacy Policy, the Terms of Service,                  'i$
+$:                  and the Student Data Privacy Addendum for Spark in the Dark Florida LLC.             :$
+$K                                                                                                         $$
+$$                  ===============================================================================        $$
+$$                  PART 1 OF 3 -- PRIVACY POLICY                                                          $$
+$$                  ===============================================================================        $$
+$$                  Privacy Policy -- Spark in the Dark Florida LLC                                        $$
+$$                                                                                                         $$
+$$                  Built on the NO-COLLECTION architecture: the apps have no user accounts,               $$
+$:                  no ads, no analytics or tracking SDKs, and all app processing happens on               :$
+$Q.                 the device.                                                                            .P$
+$$$                                                                                                        $$$
+$$:                 Effective date: 7 DECEMBER 2026                                                        :$$
+$$:                                                                                                        :$$
+$$:                 1. Who we are                                                                          :$$
+$$:                 Spark in the Dark Florida LLC ("Spark," "we," "us")                                    :$$
+$$:                 Privacy contact: privacy@sparkflorida.org                                              :$$
+$$:                 General contact: support@sparkflorida.org                                              :$$
+$$:                 This policy covers our mobile apps (including BassLab, SoundSeer, and DubLab),         :$$
+$$$                 our web app, and our websites sparkflorida.org and basslab.science (together,          $$$
+$$P                 the "Services"). Our apps are designed for classroom and home science                  7$$
+$$:.                demonstrations and are used by teachers, parents, and students, including            .:$$
+$$$                 children under 13.                                                                     $$$
+$$:                                                                                                        :$$
+$$:                 2. Our core commitment                                                                 :$$
+$$:                 Our apps are built so that there is nothing to collect:                                :$$
+$$:                 * No accounts. The apps never ask anyone -- child or adult -- to register,             :$$
+$$:                   sign in, or provide a name, email address, or password.                              :$$
+$$:                 * No advertising. The apps contain no ads and no advertising SDKs.                     :$$
+$$:                 * No tracking or analytics. The apps contain no analytics, crash reporting, or         :$$
+$$:                   behavioral-tracking SDKs, and we do not collect device identifiers (including        :$$
+$$:                   the Android advertising ID), location, or usage profiles.                          :$$
+$$:                 * No sale or sharing. We do not sell personal information, and we do not share           :$$
+$$:                   personal information with third parties for marketing, advertising, profiling, or      :$$
+$$:                   AI model training.                                                                   :$$
+$$:                 * On-device only. All app functions (including frequency generation and any            :$$
+$$:                   settings you choose) run and are stored only on your device. Settings are            :$$
+$$:                   deleted when you uninstall the app.                                                  :$$
+$$:                 * On-device microphone processing. If an app requests access to your device's          :$$
+$$:                   microphone (for example, to visualize sound frequencies in real time), audio is        :$$
+$$:                   processed instantaneously in memory on your device only. Audio is never              :$$
+$$:                   recorded, stored, or transmitted off the device.                                     :$$
+$$:                                                                                                        :$$
+$$:                 3. Information we receive                                                              :$$
+$$:                 Because of the design above, the only personal information we ever receive is          :$$
+$$:                 information someone sends us directly:                                                 :$$
+$$:                 * Support messages. If you email us, we receive your email address, your name as       :$$
+$$:                   it appears in your email, and the contents of your message. We use it only to        :$$
+$$:                   respond to you and to operate and improve the Services. Legal basis (EEA/UK):        :$$
+$$:                   our legitimate interest in answering inquiries; where applicable, your consent.      :$$
+$$:                 * Purchases. If you buy a paid app, the purchase is processed by Google Play or        :$$
+$$:                   the Apple App Store under their own privacy policies. We do not receive or store     :$$
+$$:                   your payment card details.                                                           :$$
+$$:                 * Websites. Our websites do not set tracking or advertising cookies and do not use     :$$
+$$:                   third-party analytics.                                                               :$$
+$$:                 We do not knowingly receive any other personal information through the Services.       :$$
+$$:                                                                                                        :$$
+$$:                 4. Children's privacy (COPPA)                                                          :$$
+$$:                 Our apps are directed in part to children under 13 and comply with the U.S.            :$$
+$$:                 Children's Online Privacy Protection Act (COPPA):                                      :$$
+$$:                 * The apps collect no personal information from children -- no names, addresses,       :$$
+$$:                   photos, voice recordings, persistent identifiers, or geolocation -- so no parental   :$$
+$$:                   consent is required for app use.                                                     :$$
+$$:                 * Because the apps contain no ads and no third-party SDKs that collect data, no        :$$
+$$:                   child's information is disclosed to any third party through the apps.              :$$
+$$:                 * If a child contacts us by email (for example, through a support link), a parent      :$$
+$$:                   or guardian may review that communication, ask us to delete it, and ask us to        :$$
+$$:                   refuse further contact, by writing to privacy@sparkflorida.org. We delete such       :$$
+$$:                   communications as described in Section 7.                                            :$$
+$$:                 * We retain children's personal information, if any is ever received, only as long     :$$
+$$:                   as reasonably necessary to respond to the inquiry, and never indefinitely. Our       :$$
+$$:                   written data-retention and information security practices for children's             :$$
+$$:                   information are summarized in Sections 7 and 8.                                      :$$
+$$:                                                                                                        :$$
+$$:                 5. Student privacy and FERPA                                                           :$$
+$$:                 Our apps are designed so that schools do not need to give us student data:             :$$
+$$:                 * The apps collect no student information and we do not create, receive, or            :$$
+$$:                   maintain education records as defined by the Family Educational Rights and           :$$
+$$:                   Privacy Act (FERPA).                                                                 :$$
+$$:                 * If a school chooses to send us information that is an education record (for          :$$
+$$:                   example, in a support request), we will treat it as confidential education-record    :$$
+$$:                   information: we act solely as a "school official" under the school's direct          :$$
+$$:                   control, use it only to provide the requested service, do not redisclose it, and     :$$
+$$:                   delete it on the school's instruction.                                               :$$
+$$:                 * Schools may request our Student Data Privacy Addendum, which states these            :$$
+$$:                   commitments in contract form. We do not use student data for advertising,            :$$
+$$:                   profiling, or any purpose other than providing the Services to the school.           :$$
+$$:                                                                                                        :$$
+$$:                 6. International users and GDPR                                                        :$$
+$$:                 For users in the European Economic Area, the United Kingdom, and other regions with    :$$
+$$:                 data-protection laws (including IB World Schools worldwide):                           :$$
+$$:                 * Controller. Spark in the Dark Florida LLC is the controller of the limited           :$$
+$$:                   personal information described in Section 3.                                         :$$
+$$:                 * Data minimization. By design, the apps collect no personal data at all; the only     :$$
+$$:                   processing is of messages you send us and purchases handled by the app stores.       :$$
+$$:                 * Your rights. You may request access, rectification, erasure, restriction,            :$$
+$$:                   portability, and objection to processing of your personal information, and you may   :$$
+$$:                   withdraw consent at any time. Write to privacy@sparkflorida.org; we respond within   :$$
+$$:                   30 days.                                                                             :$$
+$$:                 * Children's consent age. Because the apps collect no data, no child's consent is      :$$
+$$:                   needed to use them. We do not offer any information-society service that requires    :$$
+$$:                   a child to submit personal data.                                                     :$$
+$$:                 * Cross-border transfers. We do not transfer app data across borders because no app    :$$
+$$:                   data leaves the device. Support messages sent to us are received and stored in the   :$$
+$$:                   United States; by sending us a message you understand it will be processed there.    :$$
+$$:                 * Complaints. You may complain to your local data protection authority; we ask that    :$$
+$$:                   you contact us first so we can help.                                                 :$$
+$$:                                                                                                        :$$
+$$:                 7. Data retention                                                                      :$$
+$$:                 * App data: none leaves the device; uninstalling deletes local settings. Retention:    :$$
+$$:                   none on our systems.                                                                 :$$
+$$:                 * Support messages: deleted no later than 24 months after the conversation ends,       :$$
+$$:                   sooner on request.                                                                   :$$
+$$:                 * Children's information (if ever received): deleted as soon as the inquiry is         :$$
+$$:                   resolved, and in all cases within 90 days.                                           :$$
+$$:                 We do not retain personal information indefinitely.                                    :$$
+$$:                                                                                                        :$$
+$$:                 8. Security                                                                            :$$
+$$:                 We maintain administrative, technical, and physical safeguards appropriate to the      :$$
+$$:                 small amount of information we handle, including a written information security        :$$
+$$:                 program covering any children's or student information, access limited to those who    :$$
+$$:                 need it, and encryption of email and stored files in transit and at rest where         :$$
+$$:                 supported by our providers. No system is perfectly secure, but our strongest         :$$
+$$:                 safeguard is architectural: the apps collect nothing.                                  :$$
+$$:                                                                                                        :$$
+$$:                 9. Third parties                                                                       :$$
+$$:                 We share personal information with no one, except:                                     :$$
+$$:                 * Service providers that operate our email and website hosting, who process support    :$$
+$$:                   messages and server logs only on our instructions: name.com                          :$$
+$$:                 * Where required by law, or to protect the safety of a child.                          :$$
+$$:                 No third-party SDK in our apps collects personal information. If we ever add a         :$$
+$$:                 third-party service that receives personal information, we will update this policy     :$$
+$$:                 and, where children's information is involved, obtain any parental consent the law     :$$
+$$:                 requires before the change takes effect.                                               :$$
+$$:                                                                                                        :$$
+$$:                 10. Google Play Families Policy                                                        :$$
+$$:                 Our apps' target audience includes children. Accordingly: the apps use no              :$$
+$$:                 advertising SDKs at all (and therefore no non-certified ad SDKs), show no            :$$
+$$:                 personalized advertising, collect no persistent identifiers from children, and this    :$$
+$$:                 policy discloses our data practices for children, as the Families Policy requires.     :$$
+$$:                                                                                                        :$$
+$$:                 11. Changes to this policy                                                             :$$
+$$:                 If we change how the Services handle information, we will post the new policy at        :$$
+$$:                 sparkflorida.org/policies.txt with a new "Last updated" date, and we will not apply    :$$
+$$:                 a change that increases collection from children until we have given the notice and    :$$
+$$:                 obtained the consent the law requires.                                                 :$$
+$$:                                                                                                        :$$
+$$:                 12. Contact                                                                            :$$
+$$:                 Privacy questions, parental requests, and school inquiries: privacy@sparkflorida.org   :$$
+$$:                                                                                                        :$$
+$$:                 ===============================================================================        :$$
+$$:                 PART 2 OF 3 -- TERMS OF SERVICE                                                        :$$
+$$:                 ===============================================================================        :$$
+$$:                 Terms of Service -- Spark in the Dark Florida LLC                                      :$$
+$$:                                                                                                        :$$
+$$:                 Effective date: 7 DECEMBER 2026                                                        :$$
+$$:                                                                                                        :$$
+$$:                 1. Agreement                                                                           :$$
+$$:                 These Terms of Service ("Terms") are an agreement between you and Spark in the Dark    :$$
+$$:                 Florida LLC ("Spark," "we," "us"), 1770 Douglas Avenue, Dunedin, FL 34698, for use     :$$
+$$:                 of our mobile apps (including BassLab, SoundSeer, and DubLab), our web app, and our    :$$
+$$:                 websites sparkflorida.org and basslab.science (the "Services"). By using the           :$$
+$$:                 Services you agree to these Terms and to our Privacy Policy.                           :$$
+$$:                                                                                                        :$$
+$$:                 2. Who may use the Services                                                            :$$
+$$:                 * The Services are educational tools for teachers, parents, and students. Children     :$$
+$$:                   may use the apps under the supervision of a parent, guardian, or teacher.            :$$
+$$:                 * If you use the Services on behalf of a school or other organization, you represent   :$$
+$$:                   that you are authorized to bind that organization to these Terms. Schools' use is    :$$
+$$:                   also covered by our Student Data Privacy Addendum where one is in place.             :$$
+$$:                 * If you are under the age of digital consent in your country, a parent, guardian, or  :$$
+$$:                   your school must agree to these Terms for you.                                       :$$
+$$:                                                                                                        :$$
+$$:                 3. License                                                                             :$$
+$$:                 We grant you a personal, non-exclusive, non-transferable, revocable license to         :$$
+$$:                 install and use the apps on devices you own or control, for personal and classroom     :$$
+$$:                 educational use. The apps, their content, and the Spark, BassLab, SoundSeer, and       :$$
+$$:                 DubLab names and logos are owned by Spark in the Dark Florida LLC and are protected    :$$
+$$:                 by intellectual-property law. You may not copy, modify, reverse-engineer (except       :$$
+$$:                 where the law guarantees that right), resell, or redistribute the apps.                :$$
+$$:                                                                                                        :$$
+$$:                 4. Acceptable use                                                                      :$$
+$$:                 You agree not to: use the Services unlawfully; attempt to access the Services'         :$$
+$$:                 systems or other users' devices without authorization; interfere with the Services'    :$$
+$$:                 operation; or use the Services to collect information about children or students.      :$$
+$$:                 The apps collect no user data, and you may not configure or combine them with any      :$$
+$$:                 third-party tool in a way that does so on our behalf.                                  :$$
+$$:                                                                                                        :$$
+$$:                 5. Safety -- please read                                                               :$$
+$$:                 The apps generate sound, including low-frequency tones, intended to be played          :$$
+$$:                 through speakers as part of a science demonstration.                                   :$$
+$$:                 * Hearing safety: Keep volumes at a comfortable level, especially for children.        :$$
+$$:                   Prolonged exposure to loud sound at any frequency can damage hearing.                :$$
+$$:                 * Supervision: The oobleck (cornstarch-and-water) demonstration should be run by, or   :$$
+$$:                   under the supervision of, an adult. Protect equipment from spills; oobleck is        :$$
+$$:                   non-toxic but messy.                                                                 :$$
+$$:                 * Equipment: Use amplifiers and speakers within their rated power. Spark is not        :$$
+$$:                   responsible for damage to audio equipment, devices, or property arising from a       :$$
+$$:                   demonstration.                                                                       :$$
+$$:                                                                                                        :$$
+$$:                 6. Purchases and refunds                                                               :$$
+$$:                 Paid apps are sold through Google Play or the Apple App Store. Their terms govern      :$$
+$$:                 payment, and refunds are handled by the store under its own policies. Prices may       :$$
+$$:                 change; a price change never affects a copy you have already bought.                   :$$
+$$:                                                                                                        :$$
+$$:                 7. Third-party services                                                                :$$
+$$:                 The Services may link to third-party websites (for example, hardware suppliers). We    :$$
+$$:                 do not control those sites and are not responsible for their content or practices.     :$$
+$$:                 Any hardware you buy is from the seller, not from Spark, unless we expressly say       :$$
+$$:                 otherwise.                                                                             :$$
+$$:                                                                                                        :$$
+$$:                 8. Disclaimer of warranties                                                            :$$
+$$:                 The Services are provided "as is" and "as available," for educational purposes. We     :$$
+$$:                 do not warrant that the Services will be uninterrupted or error-free, or that any      :$$
+$$:                 particular demonstration will produce a particular result. To the fullest extent       :$$
+$$:                 permitted by law, we disclaim implied warranties of merchantability, fitness for a    :$$
+$$:                 particular purpose, and non-infringement.                                              :$$
+$$:                                                                                                        :$$
+$$:                 9. Limitation of liability                                                             :$$
+$$:                 To the fullest extent permitted by law, Spark's total liability for any claim arising  :$$
+$$:                 from the Services is limited to the amount you paid for the app giving rise to the     :$$
+$$:                 claim (or $50 if you paid nothing), and Spark is not liable for indirect, incidental,  :$$
+$$:                 or consequential damages, including hearing damage or equipment damage arising from    :$$
+$$:                 use contrary to Section 5. Nothing in these Terms limits liability that cannot be      :$$
+$$:                 limited under applicable law, and nothing in these Terms affects the privacy           :$$
+$$:                 commitments in our Privacy Policy or Student Data Privacy Addendum.                    :$$
+$$:                                                                                                        :$$
+$$:                 10. Changes                                                                            :$$
+$$:                 We may update these Terms; the current version will be posted at                       :$$
+$$:                 sparkflorida.org/policies.txt with its effective date. Continued use after a change    :$$
+$$:                 takes effect means you accept the new Terms.                                           :$$
+$$:                                                                                                        :$$
+$$:                 11. Governing law                                                                      :$$
+$$:                 These Terms are governed by the laws of the State of Florida, USA, without regard to   :$$
+$$:                 its conflict-of-laws rules. Disputes will be brought in the state or federal courts    :$$
+$$:                 located in Pinellas County, Florida, unless applicable consumer-protection law in      :$$
+$$:                 your country gives you the right to bring them locally.                                :$$
+$$:                                                                                                        :$$
+$$:                 12. Contact                                                                            :$$
+$$:                 support@sparkflorida.org                                                               :$$
+$$:                 Spark in the Dark Florida LLC, 1770 Douglas Avenue, Dunedin, FL 34698                  :$$
+$$:                                                                                                        :$$
+$$:                 ===============================================================================        :$$
+$$:                 PART 3 OF 3 -- STUDENT DATA PRIVACY ADDENDUM                                           :$$
+$$:                 ===============================================================================        :$$
+$$:                 Student Data Privacy Addendum -- Spark in the Dark Florida LLC                         :$$
+$$:                                                                                                        :$$
+$$:                 Effective date: 7 DECEMBER 2026                                                        :$$
+$$:                                                                                                        :$$
+$$:                 Parties: Spark in the Dark Florida LLC ("Spark," "Provider") and the school,           :$$
+$$:                 district, or educational organization ("School") using Spark's apps, web app, or       :$$
+$$:                 websites (the "Services").                                                             :$$
+$$:                                                                                                        :$$
+$$:                 1. Design commitment (the short version)                                               :$$
+$$:                 The Services are built to collect no student data: no student accounts, no logins, no   :$$
+$$:                 analytics or advertising SDKs, no device identifiers, and all app processing occurs     :$$
+$$:                 on the device. This Addendum governs the exceptional case in which a School            :$$
+$$:                 nonetheless provides Spark with student information (for example, inside a support     :$$
+$$:                 request), so that the School's obligations under FERPA, COPPA, and -- for Schools      :$$
+$$:                 outside the United States -- the GDPR and local student-privacy law are met.           :$$
+$$:                                                                                                        :$$
+$$:                 2. Roles                                                                               :$$
+$$:                 * Under FERPA, Spark acts solely as a "school official" with a legitimate educational  :$$
+$$:                   interest, under the direct control of the School, as permitted by 34 CFR § 99.31(a)(1).:$$
+$$:                 * Under the GDPR, where it applies, the School is the controller and Spark is a        :$$
+$$:                   processor acting only on the School's documented instructions (GDPR Art. 28 terms    :$$
+$$:                   are incorporated by this section).                                                   :$$
+$$:                                                                                                        :$$
+$$:                 3. Use limitations                                                                     :$$
+$$:                 Any student information a School provides ("Student Data"):                            :$$
+$$:                 * is and remains the property of the School (and/or the student or parent, as          :$$
+$$:                   applicable);                                                                         :$$
+$$:                 * will be used solely to provide the Services and the support the School requested;    :$$
+$$:                 * will never be sold, rented, shared for marketing, used for advertising or profiling, :$$
+$$:                   or used to train artificial-intelligence models;                                     :$$
+$$:                 * will not be redisclosed to any third party except as the School directs in writing   :$$
+$$:                   or as required by law, consistent with 34 CFR § 99.33.                               :$$
+$$:                                                                                                        :$$
+$$:                 4. COPPA                                                                               :$$
+$$:                 The Services collect no personal information from children under 13. If a School uses  :$$
+$$:                 the Services with students under 13, the School confirms it is authorized to consent   :$$
+$$:                 on behalf of parents to the extent COPPA requires consent for educational use, and     :$$
+$$:                 Spark will honor any parental request relayed by the School (review, deletion,         :$$
+$$:                 refusal of further collection) within the time COPPA requires.                         :$$
+$$:                                                                                                        :$$
+$$:                 5. Security                                                                            :$$
+$$:                 Spark maintains a written information security program appropriate to the sensitivity  :$$
+$$:                 of Student Data, including access controls limited to personnel who need it,           :$$
+$$:                 encryption in transit, and periodic review of safeguards. Spark will notify the        :$$
+$$:                 School of any confirmed unauthorized access to Student Data without unreasonable       :$$
+$$:                 delay and in any event within 72 hours of confirmation, and will cooperate with the    :$$
+$$:                 School's investigation and any legally required notifications.                         :$$
+$$:                                                                                                        :$$
+$$:                 6. Sub-processors                                                                      :$$
+$$:                 Spark uses no sub-processors for Student Data. Spark will give the School at least 30  :$$
+$$:                 days' notice before adding any sub-processor that would handle Student Data, and the   :$$
+$$:                 School may object or terminate under Section 8.                                        :$$
+$$:                                                                                                        :$$
+$$:                 7. Rights assistance and deletion                                                      :$$
+$$:                 Spark will assist the School in honoring parent, eligible-student, and data-subject    :$$
+$$:                 requests (access, correction, deletion) concerning Student Data in Spark's possession. :$$
+$$:                 On the School's instruction, at the end of the service relationship, or within 90     :$$
+$$:                 days of resolving an inquiry, Spark will delete all Student Data in its possession     :$$
+$$:                 within 30 days and confirm deletion in writing, unless retention is required by law.   :$$
+$$:                                                                                                        :$$
+$$:                 8. Term and termination                                                                :$$
+$$:                 This Addendum applies while the School uses the Services and survives for as long as   :$$
+$$:                 Spark holds Student Data. Either party may terminate the service relationship at any   :$$
+$$:                 time; Sections 3, 5, and 7 survive termination until all Student Data is deleted.      :$$
+$$:                                                                                                        :$$
+$$:                 9. Contact                                                                             :$$
+$$:                 Privacy and school-data inquiries: privacy@sparkflorida.org                            :$$
+$$:                                                                                                        :$$
+$$:                 -------------------------------------------------------------------------------        :$$
+$$:                 EXECUTION / SIGNATURES (OPTIONAL -- FOR SCHOOL DISTRICT RECORDS)                       :$$
+$$:                 -------------------------------------------------------------------------------        :$$
+$$:                                                                                                        :$$
+$$:                 SPARK IN THE DARK FLORIDA LLC               SCHOOL / DISTRICT                          :$$
+$$:                                                                                                        :$$
+$$:                 By: _______________________________         By: _______________________________        :$$
+$$:                 Name:                                       Name:                                      :$$
+$$:                 Title: Managing Member                      Title:                                     :$$
+$$:                 Date:                                       School/District:                           :$$
+$$:                                                             Date:                                      :$$
+$$$                                                                                                        $$$
+$$P                                                                                                       7$$
+$$:.                                                                                                     .:$$
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+||   ||   [[                                                                                      ]]  ||   ||
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+$$$$$M'               ,,,vvvmMMPRYPi                                      iPYRPMmvvv,,,                 bBW$$
+$$$$$'          __vvmMMMMMMM$GGGGM$$i                                    i$$MGGGG$MMMMMMMmvv__          $$$$$
+$$Q^'      _,n$$$$$$$$$$$$$$$"   "J$Bl                                  lB$J"   "$$$$$$$$$$$$$$n,_      '^Y$$
+$i'   .,nm$$$$$$$R^` _ `$$$$$$$:  |$$b:                                :b$$|  :$$$$$$$` _`^R$$$$$$$mn,.   'i$
+$:    m$$$$YT^$$$$B_ ``_v$$$$$$$b::$$$:                                :$$$::b$$$$$$$v_`` _B$$$$"^TY$$$$m  :$
+$K    B$$P   d$$$$$$$nn$$$MMMM$$$$b:$$l                                l$$:b$$$$MMMM$$$nn$$$$$$$$L,  P$$B  $$
+$$   'W$:  f$$$MMM$$$$$$$$MMM$$$$$$:$$o                                o$$:$$$$$$MMM$$$$$$$$$MMM$$$Z  7$W' $$
+$$   Y$$  l$$$MMM$$$$$$$$$$$$$$MMM$$$$R                                R$$$$MMM$$$$$$$$$$$$$$MMM$$$l  l$Y  $$
+$$   '$$i l$$$$$$PT"`       `"YM$$M$$$$:                              :$$$$M$$MY"`       `"TP$$$$$$l i$$'  $$
+$$    $W$ $$$$$P                `$$MM$$Y                              Y$$MM$$`                P$$$$$ $W$   $$
+$$   'M$$$$$$M      _:;;;:.      J$$$$M,                              ,M$$$$J      .:;;;:_      M$$$$$$M'  $$
+$$    $$$MM$$l.    'lMMMMMD:     Y$$$$$K                              K$$$$$Y     :DMMMMMl'    .l$$MM$$$   $$
+$$    Y$$$$$$$l     "MMMMMMD     l$$$$$n                              n$$$$$l     DMMMMMM"     l$$$$$$$Y   $$
+$:   'M$MMM$$l,      ^YYY^      d$$$ 7$,                             ,$Y $$$d      ^YYY^      ,l$$MMM$M'   :$
+$Q.   I$$$$$$$$y             _,q$$$  $$K                              K$$  $$$q,_             y$$$$$$$I:  .P$
+$$$  '$$$~$$$$44y,_    _.,p$$$$$$: Y$$D                               D$$Y :$$$$$$p,._    _,y44$$$$~$$$:  $$$
+$$:   J$$K  '$$$MMM$$$$$$MMMMM$$@  TD$$b                              b$$DT  @$$MMMMM$$$$$$MMM$$$'  7$J:  :$$
+$$:   :$W$i,  @$$MM$$$$&7$P$$$$$$$b_`"$M                              M$"`_b$$$$$$$P$7&$$$$MM$$@  ,i$W$:  :$$
+$$:    $$$$K  f$$$$PT"`       `"YM$M$ i$,                            ,$i $M$MY"`       `"TP$$$$f  K$$$$:  :$$
+$$:   :$W$$ Y$$P                `$$$$$$l                              l$$$$$$`                P$$Y $$W$:  :$$
+$$:   :$$$  $$M      _:;;;:.      J$$$$l,                            ,l$$$$J      .:;;;:_      M$$  $$$:  :$$
+$$:   :$$$$$$l.    'lMMMMMD:     Y$$$$$K                              K$$$$$Y     :DMMMMMl'    .l$$$$$$:  :$$
+$$:   :%W$$$$l      "MMMMMMD     l$MM$$K.                            .K$$MM$l     DMMMMMM"      l$$$$W%:  :$$
+$$$   `PWW$M$$l,      ^YYY^      d$$M$$$:                            :$$$M$$d      ^YYY^      ,l$$M$WWP`  $$$
+$$P   :$$W$$$$$y             _,q$MM$$$$l,                            ,l$$$$MM$q,_             y$$$$$W$$:  7$$
+$$:.  :$$$Q$QQ$$44y,_    _.,p$$$$$MMM$$Kb                            bK$$MMM$$$$$p,._    _,y44$$QQ$Q$$$: .:$$
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+||   ||   [[                                                                                      ]]  ||   ||
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
