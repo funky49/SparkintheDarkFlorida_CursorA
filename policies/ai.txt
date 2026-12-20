@@ -1,1 +1,8 @@
+AI Content Disclosure
+The developer describes how their process uses AI Generated Content like this:
 
+During the development of our apps, we have used AI-assisted tools in several areas to support our development process.
+- Programming – AI-assisted coding tools have been used to plan, write, and upload code.
+- Artwork and textures – Human crafted artwork is pursued and used by the developer first. AI art is used for placeholders.
+- Music – Human crafted artwork is pursued and used by the developer first.
+- Localization – AI-assisted translation will be used for non-English languages.
