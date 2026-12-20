@@ -1,0 +1,64 @@
+Student Data Privacy Addendum — Spark in the Dark Florida LLC
+
+Parties: Spark in the Dark Florida LLC ("Spark," "Provider") and the
+school, district, or educational organization ("School") using Spark's
+apps, web app, or websites (the "Services").
+1. Design commitment (the short version)
+The Services are built to collect no student data: no student accounts,
+no logins, no analytics or advertising SDKs, no device identifiers,
+and all app processing occurs on the device. This Addendum governs the
+exceptional case in which a School nonetheless provides Spark with
+student information (for example, inside a support request), so that
+the School's obligations under FERPA, COPPA, and — for Schools outside
+the United States — the GDPR and local student-privacy law are met.
+2. Roles
+Under FERPA, Spark acts solely as a "school official" with a
+  legitimate educational interest, under the direct control of the
+  School, as permitted by 34 CFR § 99.31(a)(1).
+Under the GDPR, where it applies, the School is the controller and
+  Spark is a processor acting only on the School's documented
+  instructions (GDPR Art. 28 terms are incorporated by this section).
+3. Use limitations
+Any student information a School provides ("Student Data"):
+is and remains the property of the School (and/or the student or
+  parent, as applicable);
+will be used solely to provide the Services and the support the
+  School requested;
+will never be sold, rented, shared for marketing, used for
+  advertising or profiling, or used to train artificial-intelligence
+  models;
+will not be redisclosed to any third party except as the School
+  directs in writing or as required by law, consistent with
+  34 CFR § 99.33.
+4. COPPA
+The Services collect no personal information from children under 13.
+If a School uses the Services with students under 13, the School
+confirms it is authorized to consent on behalf of parents to the
+extent COPPA requires consent for educational use, and Spark will
+honor any parental request relayed by the School (review, deletion,
+refusal of further collection) within the time COPPA requires.
+5. Security
+Spark maintains a written information security program appropriate to
+the sensitivity of Student Data, including access controls limited to
+personnel who need it, encryption in transit, and periodic review of
+safeguards. Spark will notify the School of any confirmed unauthorized
+access to Student Data without unreasonable delay and in any event
+within 72 hours of confirmation, and will cooperate with the School's
+investigation and any legally required notifications.
+6. Sub-processors
+Spark uses no sub-processors for Student Data. Spark
+will give the School at least 30 days' notice before adding any
+sub-processor that would handle Student Data, and the School may
+object or terminate under Section 8.
+7. Rights assistance and deletion
+Spark will assist the School in honoring parent, eligible-student, and
+data-subject requests but we are not intending on collecting anything from kids.
+8. Term and termination
+This Addendum applies while the School uses the Services and survives
+for as long as Spark holds Student Data. Either party may terminate
+the service relationship at any time; Sections 3, 5, and 7 survive
+termination until all Student Data is deleted.
+9. Contact
+Privacy and school-data inquiries: privacy@sparkflorida.org
+
+Spark in the Dark Florida LLC
