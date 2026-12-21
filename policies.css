@@ -1,0 +1,160 @@
+:root {
+  color-scheme: dark;
+  --bg: #14110e;
+  --panel: #1d1914;
+  --ink: #f3ead7;
+  --muted: #b7aa93;
+  --line: #3a3228;
+  --accent: #e0b15a;
+  --error: #f0a090;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+header {
+  margin-bottom: 28px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.lede,
+.scroll-hint,
+#status,
+.error,
+summary {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.lede {
+  margin: 0;
+  max-width: 42rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 6px 10px;
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.92rem;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+
+.scroll-hint {
+  display: none;
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+#status {
+  min-height: 1.4em;
+  color: var(--muted);
+}
+
+#status.error,
+.error {
+  color: var(--error);
+}
+
+.policy {
+  margin-top: 36px;
+  scroll-margin-top: 16px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.frame-wrap,
+pre.frame {
+  max-width: 100%;
+}
+
+pre.frame {
+  margin: 0;
+  padding: 16px 12px;
+  overflow-x: auto;
+  background: #0c0b09;
+  border: 1px solid var(--line);
+  color: #f6f0e4;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 12px;
+  line-height: 1.08;
+  letter-spacing: 0;
+  white-space: pre;
+  tab-size: 4;
+}
+
+details {
+  margin-top: 10px;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+
+pre.plain {
+  margin: 10px 0 0;
+  padding: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 920px) {
+  .scroll-hint {
+    display: block;
+  }
+
+  main {
+    padding: 24px 12px 48px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}
