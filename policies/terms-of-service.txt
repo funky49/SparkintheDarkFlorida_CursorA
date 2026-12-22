@@ -77,7 +77,7 @@ that cannot be limited under applicable law, and nothing in these
 Terms affects the privacy commitments in our Privacy Policy or Student
 Data Privacy Addendum.
 10. Changes
-We may update these Terms; the current version will be posted at sparkflorida.org/policies.txt
+We may update these Terms; the current version will be posted at https://sparkflorida.org/policies.html
  with its effective date. Continued use after a
 change takes effect means you accept the new Terms.
 11. Governing law
