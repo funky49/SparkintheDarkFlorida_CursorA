@@ -1,8 +1,8 @@
 const POLICY_PATHS = [
-  "ai.txt",
-  "privacy.txt",
-  "student-data-privacy.txt",
-  "terms-of-service.txt",
+  "policies/ai.txt",
+  "policies/privacy.txt",
+  "policies/student-data-privacy.txt",
+  "policies/terms-of-service.txt",
 ];
 
 const FRAME_WIDTH = 109;
@@ -186,6 +186,14 @@ function renderFrame(templateText, title, filename, bodyText) {
   return lines.join("\n");
 }
 
+async function readText(path) {
+  const response = await fetch(path);
+  if (!response.ok) {
+    throw new Error("Could not read " + path + " (" + response.status + ")");
+  }
+  return response.text();
+}
+
 function embeddedText(id) {
   const node = document.getElementById(id);
   if (!node) throw new Error("Missing " + id);
@@ -230,7 +238,7 @@ function policySection(path, frame, plain, error) {
   return section;
 }
 
-function loadPolicies() {
+async function loadPolicies() {
   const status = document.getElementById("status");
   const list = document.getElementById("policies");
   const nav = document.getElementById("policy-nav");
@@ -251,15 +259,17 @@ function loadPolicies() {
     return;
   }
 
+  status.textContent = "Loading policies…";
+
   for (const path of POLICY_PATHS) {
     const title = titleFor(path);
     const filename = path.split("/").pop();
     try {
-      const body = embeddedText("policy-" + filename.replace(/\.txt$/i, ""));
+      const body = await readText(path);
       const frame = renderFrame(templateText, title, filename, body);
       list.appendChild(policySection(path, frame, body.replace(/\r\n/g, "\n"), ""));
     } catch (error) {
-      const message = title + " could not be loaded.";
+      const message = title + " could not be loaded from " + path + ".";
       const frame = renderFrame(templateText, title, filename, message);
       list.appendChild(policySection(path, frame, message, message));
     }
