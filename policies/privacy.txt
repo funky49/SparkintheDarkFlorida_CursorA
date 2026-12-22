@@ -145,7 +145,7 @@ from children, and this policy discloses our data practices for
 children, as the Families Policy requires.
 11. Changes to this policy
 If we change how the Services handle information, we will post the new
-policy at sparkflorida.org/policies.txt with a new "Last updated" date,
+policy at sparkflorida.org/policies with a new "Last updated" date,
 and we will not apply a change that increases collection from children
 until we have given the notice and obtained the consent the law
 requires.
