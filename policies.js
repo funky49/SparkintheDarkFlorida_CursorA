@@ -1,5 +1,6 @@
 const POLICY_PATHS = [
   "policies/ai.txt",
+  "policies/gambling.txt",
   "policies/privacy.txt",
   "policies/student-data-privacy.txt",
   "policies/terms-of-service.txt",
@@ -12,6 +13,7 @@ const TEXT_WIDTH = TEXT_RIGHT - TEXT_LEFT;
 
 const TITLES = {
   "ai.txt": "AI",
+  "gambling.txt": "Gambling",
   "privacy.txt": "Privacy",
   "student-data-privacy.txt": "Student Data Privacy",
   "terms-of-service.txt": "Terms of Service",
